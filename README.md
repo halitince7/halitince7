@@ -36,8 +36,6 @@ get the code, the backtest and the report. No code, real results.
 ```
 
 Mathematics at Boğaziçi University (BSc), then an MSc and about four years of doctoral research.
-Somewhere along the way I also studied philosophy and international relations, apparently because
-one source of confusion wasn't enough.
 
 ## Open source
 
@@ -58,7 +56,7 @@ one source of confusion wasn't enough.
 - Linear algebra and matrix algorithms, and an interactive talk on
   [Massey's secret sharing scheme](https://github.com/halitince7/secret_sharing)
 - Efficient LLM inference (vLLM, SGLang) and private, on-premises AI
-- Philosophy of science, especially when a model confidently cites a paper that doesn't exist
+- Making LLM agents reliable, especially when a model confidently cites a paper that doesn't exist
 
 $$
 \lim_{t \to \infty} \text{side projects}(t) = \infty

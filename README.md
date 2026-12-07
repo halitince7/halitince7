@@ -1,7 +1,7 @@
 <h1 align="center">Halit Ince</h1>
 
 <p align="center">
-  Mathematician by training · AI engineer by profession · founder by stubbornness<br>
+  Mathematician by training · software engineer by profession · founder by stubbornness<br>
   Istanbul
 </p>
 
